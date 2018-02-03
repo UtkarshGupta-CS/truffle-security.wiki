@@ -5,14 +5,14 @@ This documentation is a work in progress.
 The only integration in truffle security box right now is of Solium linting. The default configuration files are provided.
 
 ## Installation & Usage
-- Install Truffle
+- Install Truffle globally
 
         npm install -g truffle
 <br>
 
-- Clone this repo
+- Download the box. This also takes care of installing the necessary dependencies.
 
-        git clone https://github.com/UtkarshGupta-CS/truffle-security
+        truffle unbox UtkarshGupta-CS/truffle-security
 <br>
 
 - Enter the boilerplate
